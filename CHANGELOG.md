@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2 - 2026-12-18
+
+- Fixed one-cent underpayments when a net seller payout falls exactly halfway between two currency units.
+- Updated the build to the stable Paper 26.3 API.
+
 ## 1.2.1 - 2026-10-10
 
 - Added Minecraft 26.3 compatibility and verified the clean build and automated test suite against Paper API 26.3.
