@@ -33,7 +33,3 @@ gui:
 transactions:
   reservation-timeout-seconds: 300
   audit-retention-days: 180
-
-metrics:
-  enabled: true
-  bstats-id: 27943

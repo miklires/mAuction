@@ -30,7 +30,7 @@ mAuction provides a clear inventory marketplace, fast item search, durable listi
 - Automatic expiration and recovery of unsold items on login.
 - Configurable listing limits, price range, cooldown, serialized-item size cap, and material blacklist.
 - Async H2 persistence and Folia-safe player/inventory scheduling.
-- English and Russian message files, optional bStats metrics, and admin reload.
+- English and Russian message files and admin reload.
 
 ## Commands
 

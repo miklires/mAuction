@@ -11,7 +11,6 @@ import java.util.Comparator;
 import java.util.ArrayList;
 import net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer;
 import net.milkbowl.vault.economy.Economy;
-import org.bstats.bukkit.Metrics;
 import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
@@ -52,7 +51,6 @@ public final class MAuctionPlugin extends JavaPlugin implements CommandExecutor,
         getServer().getPluginManager().registerEvents(this, this);
         long refresh=Math.clamp(getConfig().getLong("gui.live-refresh-ticks",20),10,200);
         getServer().getGlobalRegionScheduler().runAtFixedRate(this,task->refreshOpenMenus(),refresh,refresh);
-        if (getConfig().getBoolean("metrics.enabled", true)) { int id=Math.max(0,getConfig().getInt("metrics.bstats-id",27943)); if(id>0)new Metrics(this,id); }
     }
 
     @Override public void onDisable() { if (repository != null) repository.close(); }
