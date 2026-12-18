@@ -1,10 +1,10 @@
 name: mAuction
 version: ${version}
 main: io.github.miklires.mauction.MAuctionPlugin
-api-version: '26.3'
+api-version: '26.4'
 author: miklires
 description: Transactional player auction house
-folia-supported: true
+folia-supported: false
 depend: [Vault]
 libraries: [com.h2database:h2:2.3.232]
 commands:
